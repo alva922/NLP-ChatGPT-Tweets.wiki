@@ -35,3 +35,8 @@ End Date:  2023-03-29 00:00:00.
 * Edit the date column
 * Pre-processing by removing links, new line characters, multiple space characters, and converting to lowercase
 ## NLP EDA
+* Let's perform topic Modeling LDA using 10k most liked tweets
+* We apply WordNetLemmatizer() while setting stopwords.words('english')
+* Create a dictionary of words and their frequency
+* Topic modeling using LDA gensim.models.ldamodel.LdaModel(corpus=corpus, id2word=dictionary, num_topics=10, random_state=100, update_every=1, chunksize=100, passes=10, alpha='auto', per_word_topics=True)
+* 
