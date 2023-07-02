@@ -19,5 +19,13 @@ OpenAI recently released its latest [GPT-4 model](https://beebom.com/openai-gpt
 
 ChatGPT has been used for customer service, marketing and sales, NLP, and other [business applications](https://medium.com/@yashbansal42/10-practical-applications-of-chat-gpt-in-business-and-beyond-a980f6759381) including research, data analysis and analytics.
 
+## About Twitter Dataset
 
+The [dataset](https://www.kaggle.com/code/khalidryder777/comprehensive-analysis-of-500k-tweets-on-chatgpt/input) consists of two CSV files, the originally scraped dataset, and a preprocessed dataset. The dataset has 6 columns: date, id, content, username, like_count and retweet_count. 
+
+The table [TwitterJanMar23.csv](https://www.kaggle.com/code/khalidryder777/comprehensive-analysis-of-500k-tweets-on-chatgpt/input) has the following shape (500000, 6).
+
+Start Date:  2023-01-04 00:00:00.
+
+End Date:  2023-03-29 00:00:00.
 
