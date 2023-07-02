@@ -29,3 +29,7 @@ Start Date:  2023-01-04 00:00:00.
 
 End Date:  2023-03-29 00:00:00.
 
+## Text Data Pre-Processing
+
+* Remove missing values
+* Edit the date column
