@@ -33,3 +33,5 @@ End Date:  2023-03-29 00:00:00.
 
 * Remove missing values
 * Edit the date column
+* Pre-processing by removing links, new line characters, multiple space characters, and converting to lowercase
+## NLP EDA
