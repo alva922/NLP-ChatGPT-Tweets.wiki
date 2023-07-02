@@ -52,3 +52,9 @@ stocks_df = yf.download(ticker_symbols, start=start_date, end=end_date)['Adj Clo
 
 We plot Stock Prices and Tweet Counts
 
+## Bigrams/Trigrams Counts
+Let's perform the Text Analysis using Top Bigrams and Trigrams.
+We need [the function](https://www.kaggle.com/code/khalidryder777/comprehensive-analysis-of-500k-tweets-on-chatgpt/notebook) to get n-grams.
+We plot the top 10 bigram/trigrams count by excluding 'chat', 'gpt', and 'chatgpt' from n-grams to get better results focusing on other aspects related to ChatGPT.
+
+def get_top_n_ngrams(corpus, n=None, ngram=2)
