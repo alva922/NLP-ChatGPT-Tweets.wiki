@@ -3,5 +3,21 @@ Welcome to the NLP-ChatGPT-Tweets wiki!
 
 This Python project is a continuation, revision and extension of the recent data science [study](https://www.kaggle.com/code/khalidryder777/comprehensive-analysis-of-500k-tweets-on-chatgpt/notebook) of 500k tweets about ChatGPT in Q1'23. Our objective is to unveil public opinion and ChatGPT role in shaping the future of AI-powered LLMs.  This includes text processing, sentiment analysis, identification of influencers, and advanced visualization of NLP word clouds, Ngram counts, topic modelling LDA, and stock impacts.
 
+## About ChatGPT
+
+[OpenAI](https://openai.com/) created ChatGPT, a LLM that has the ability to change how we communicate with one another and with technology. 
+
+ The language model can answer questions and assist you with tasks, such as composing emails, essays, and code.
+
+According to [analysis](https://news.yahoo.com/chatgpt-fastest-growing-app-history-142338104.html?guccounter=1) by Swiss bank UBS, ChatGPT is the [fastest-growing app of all time](https://www.zdnet.com/article/chatgpt-just-became-the-fastest-growing-app-of-all-time/). The analysis estimates that ChatGPT had 100 million active users in January 2023, only two months after its launch on November 30, 2022. 
+
+You can access ChatGPT simply by visiting [chat.openai.com](http://chat.openai.com/) and creating an OpenAI account. 
+
+ChatGPT runs on a language model architecture created by OpenAI called the Generative Pre-trained Transformer (GPT). The specific GPT used by ChatGPT is fine-tuned from a model in the GPT-3.5 series, [according to OpenAI](https://openai.com/blog/chatgpt). 
+
+OpenAI recently released its latest [GPT-4 model](https://beebom.com/openai-gpt-4-new-features-image-input-how-to-use/), which is much more powerful than anything OpenAI has released so far. GPT-4 is multimodal, meaning it can interpret not only text but image inputs as well. Apart from that, it performs well in reasoning tests and supports about 26 different languages. 
+
+ChatGPT has been used for customer service, marketing and sales, NLP, and other [business applications](https://medium.com/@yashbansal42/10-practical-applications-of-chat-gpt-in-business-and-beyond-a980f6759381) including research, data analysis and analytics.
+
 
 
