@@ -64,3 +64,22 @@ def get_top_n_ngrams(corpus, n=None, ngram=2)
 * Lemmatize processed text and join everything in a list by plotting the Unigram Word Cloud
 * Extract mentions and concatenate all mentions in one string by plotting the Mentions Word Cloud
 * Extract hashtags and concatenate all hashtags in one string by plotting the Hashtag Word Cloud.
+## Conclusions
+* Max number of ChatGPT-related tweets per week is > 50k (2023-03-13).
+
+* Ben_Ccarter is the most active user in terms of the tweet volume.
+
+* DataChaz is the most influential user in terms of total likes.
+
+* MSFT and META stock prices in Q1'23 were most sensitive to the ChatGPT content on Twitter.
+
+* "Language model" and "search engine" are among top 10 bigram counts.
+
+* "Large language model", "15 min chart", and "trades 15 min" are among top 10 trigram counts.
+
+* We have generated and compared the Unigram, Mentions, and Hashtag NLP Word Clouds.
+## Explore More
+* [Trending YouTube Video Data Science, NLP Predictions & Sentiment Analysis](https://wp.me/pdMwZd-4nL)
+* [AI-Guided Drug Recommendation](https://wp.me/pdMwZd-19Z)
+* [Semantic Analysis and NLP Visualizations of Wine Reviews](https://wp.me/pdMwZd-3KE)
+* [Drug Review Data Analytics](https://wp.me/pdMwZd-168)
