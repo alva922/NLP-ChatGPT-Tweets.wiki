@@ -39,4 +39,6 @@ End Date:  2023-03-29 00:00:00.
 * We apply WordNetLemmatizer() while setting stopwords.words('english')
 * Create a dictionary of words and their frequency
 * Topic modeling using LDA gensim.models.ldamodel.LdaModel(corpus=corpus, id2word=dictionary, num_topics=10, random_state=100, update_every=1, chunksize=100, passes=10, alpha='auto', per_word_topics=True)
-* 
+* The Pearson correlation coefficient between likes and retweets is 0.7311855334621998
+* We plot Number of Tweets per Week, Most active users, most used hashtags, and mentions, Top 10 active users by tweet volume, and Top 10 Influential Users by Total Likes
+## Stock Impact
