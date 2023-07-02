@@ -58,3 +58,9 @@ We need [the function](https://www.kaggle.com/code/khalidryder777/comprehensive-
 We plot the top 10 bigram/trigrams count by excluding 'chat', 'gpt', and 'chatgpt' from n-grams to get better results focusing on other aspects related to ChatGPT.
 
 def get_top_n_ngrams(corpus, n=None, ngram=2)
+
+## NLP Word Clouds
+
+* Lemmatize processed text and join everything in a list by plotting the Unigram Word Cloud
+* Extract mentions and concatenate all mentions in one string by plotting the Mentions Word Cloud
+* Extract hashtags and concatenate all hashtags in one string by plotting the Hashtag Word Cloud.
