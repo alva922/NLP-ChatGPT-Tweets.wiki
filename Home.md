@@ -42,3 +42,13 @@ End Date:  2023-03-29 00:00:00.
 * The Pearson correlation coefficient between likes and retweets is 0.7311855334621998
 * We plot Number of Tweets per Week, Most active users, most used hashtags, and mentions, Top 10 active users by tweet volume, and Top 10 Influential Users by Total Likes
 ## Stock Impact
+
+Let's compare stock impacts in Q1'23
+
+start_date = '2023-01-04'
+end_date = '2023-03-29'
+ticker_symbols = ['MSFT', 'GOOGL', 'AMZN', 'META', 'AAPL','TSLA']
+stocks_df = yf.download(ticker_symbols, start=start_date, end=end_date)['Adj Close']
+
+We plot Stock Prices and Tweet Counts
+
